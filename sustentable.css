@@ -1,0 +1,241 @@
+/* --- Variables y Estilos Generales --- */
+:root {
+    --primary-color: #0D47A1;  /* Azul oscuro que inspira confianza */
+    --secondary-color: #1976D2; /* Azul más brillante */
+    --accent-color: #FFC107;    /* Dorado/amarillo como acento de moneda */
+    --text-color: #212121;
+    --bg-color: #f8f9fa;
+    --card-bg: #FFFFFF;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    color: var(--text-color);
+    background-color: var(--bg-color);
+    line-height: 1.7;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+h1, h2, h3 {
+    color: var(--primary-color);
+}
+
+/* --- Encabezado y Navegación --- */
+header {
+    background-color: var(--card-bg);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    margin: 0;
+    color: var(--primary-color);
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+header nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+header nav li {
+    margin-left: 2.5rem;
+}
+
+header nav a {
+    text-decoration: none;
+    color: var(--secondary-color);
+    font-weight: bold;
+    padding-bottom: 5px;
+    border-bottom: 2px solid transparent;
+    transition: color 0.3s ease, border-bottom 0.3s ease;
+}
+
+header nav a:hover {
+    color: var(--primary-color);
+    border-bottom: 2px solid var(--accent-color);
+}
+
+/* --- Sección Hero --- */
+.hero {
+    background: linear-gradient(to right, #1976D2, #0D47A1);
+    color: #FFFFFF;
+    text-align: center;
+    padding: 5rem 1rem;
+}
+
+.hero h2 {
+    color: #FFFFFF;
+    font-size: 2.8rem;
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* --- Sección de Productos --- */
+#products {
+    padding: 4rem 0;
+    text-align: center;
+}
+
+#products h2 {
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2.5rem;
+}
+
+.product-card {
+    background-color: var(--card-bg);
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+    overflow: hidden;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.product-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+.product-card h3 {
+    margin: 1.5rem 1.5rem 0.5rem;
+    font-size: 1.3rem;
+}
+
+.product-card p {
+    padding: 0 1.5rem;
+    flex-grow: 1; /* Empuja el precio y botón hacia abajo */
+}
+
+.product-card .price {
+    display: block;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--primary-color);
+    margin: 1rem 1.5rem;
+}
+
+.add-to-cart {
+    display: block;
+    width: 100%;
+    padding: 1rem;
+    background-color: var(--accent-color);
+    color: var(--text-color);
+    border: none;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.add-to-cart:hover {
+    background-color: #ffca28; /* Un amarillo un poco más oscuro */
+}
+
+/* --- Sección de Pagos --- */
+#payment-section {
+    background-color: #E3F2FD; /* Un azul muy pálido */
+    padding: 3.5rem 0;
+}
+
+.payment-info {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2.5rem;
+    flex-wrap: wrap;
+    text-align: center;
+}
+
+@media (min-width: 768px) {
+    .payment-info {
+        text-align: left;
+    }
+}
+
+.payment-info img {
+    max-width: 80px;
+}
+
+.payment-text h2 {
+    margin-top: 0;
+    font-size: 1.8rem;
+}
+
+.card-logos {
+    margin-top: 1rem;
+}
+
+.card-logo {
+    font-weight: bold;
+    color: #fff;
+    margin-right: 0.5rem;
+    padding: 0.6rem 1.2rem;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+.visa { background-color: #1a1f71; }
+.mastercard { background-color: #eb001b; }
+.amex { background-color: #2671b9; }
+
+/* --- Pie de Página --- */
+footer {
+    background-color: #263238; /* Gris oscuro */
+    color: #FFFFFF;
+    text-align: center;
+    padding: 2.5rem 0;
+    margin-top: 2rem;
+}
+
+/* --- Responsividad para móviles --- */
+@media (max-width: 768px) {
+    header .container {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    header nav li {
+        margin: 0 0.8rem;
+    }
+    
+    .hero h2 {
+        font-size: 2rem;
+    }
+}

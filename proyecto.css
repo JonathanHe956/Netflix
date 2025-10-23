@@ -1,0 +1,100 @@
+/* Importación de la fuente Segoe UI para que parezca la letra de windows */
+@import url('https://fonts.googleapis.com/css2?family=Segoe+UI&display=swap');
+
+/* === Estilos generales del cuerpo === */
+body {
+  background-color: #2D2D2D; /* Fondo oscuro para la página */
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* === Contenedor de la calculadora === */
+.calculator {
+  width: 100%;
+  background-color: #202020; /* Color de fondo de la calculadora */
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+  color: white;
+}
+
+/* === Pantalla para visualizas === */
+.display {
+  font-size: 3.5rem;
+  font-weight: bold;
+  text-align: right;
+  margin-bottom: 20px;
+  padding: 10px;
+  min-height: 65px;
+  word-wrap: break-word; /* Asegura que textos largos no se desborden */
+  word-break: break-all;
+}
+
+/* === grid de botones === */
+.buttons-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 columnas de igual tamaño */
+  gap: 10px; /* Espacio entre los botones */
+}
+
+/* === Estilos para los botones === */
+.btn {
+  border: none;
+  border-radius: 8px;
+  font-size: 1.4rem;
+  padding: 20px 0;
+  cursor: pointer;
+  transition: filter 0.2s ease; /* Transición suave para efectos */
+  color: white;
+  font-family: 'Segoe UI', sans-serif;
+  font-weight: normal;
+}
+
+/* === Colores para cada botón === */
+/* Botones de números y funciones especiales */
+.btn-number, .btn-function {
+  background-color: #323232;
+}
+
+/* Botones de operadores (+, -, etc.) */
+.btn-operator {
+  background-color: #3B3B3B;
+}
+
+/* Botón de igual (=) con un color distintivo */
+#btnIgual {
+  background-color: #005A9E;
+}
+
+/* === Estados de los botones === */
+/* Efecto al pasar el cursor sobre un botón */
+.btn:hover {
+  filter: brightness(1.5); /* Aumenta el brillo */
+}
+
+/* Efecto hover específico para el botón de igual */
+#btnIgual:hover {
+  background-color: #0078D7;
+  filter: brightness(1); /* Evita el doble efecto de brillo */
+}
+
+/* Efecto al hacer clic en un botón */
+.btn:active {
+  filter: brightness(0.8); /* Oscurece el botón temporalmente */
+}
+
+/* === Diseño responsivo === */
+/* Ajustes para pantallas pequeñas (móviles) con ancho máximo de 576px */
+@media (max-width: 576px) {
+  .display {
+    font-size: 2.8rem;
+    min-height: 55px;
+  }
+  .btn {
+    font-size: 1.2rem;
+    padding: 15px 0;
+  }
+  .calculator {
+    padding: 20px 15px;
+  }
+}

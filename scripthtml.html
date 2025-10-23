@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Demostración JavaScript</title>
+    <script src="scriptjs.js" defer></script>
+</head>
+<body>
+    <form action="#" method="get">
+        <label for="edad">¿Cuántos años tienes?</label>
+        <input type="number" id="edad" name="edad" />
+        <input type="button" value="verificar" onclick="saluda();" />
+    </form>
+    <br /><hr />
+    <h1>Numero Primo</h1>
+    <form action="#" method="get">
+        <label for="numprimo">Número a verificar</label>
+        <input type="number" id="numprimo" name="numprimo" />
+        <input type="button" value="revisar" onclick="primo();" />
+    </form>
+    <p id="resultado">Sin número</p>
+    <br /><hr />
+    <h1>Búsqueda de SubString</h1>
+    <textarea id="texto" name="texto" rows="4" cols="50" placeholder="Escribe un texto:"></textarea>
+    <input type="text" id="buscar" name="buscar" placeholder="Palabra a buscar" />
+    <input type="button" value="buscar" onclick="busca();" />
+    <p id="resulbusqueda">Sin búsqueda</p>
+    <br /><hr />
+    <h1>Juego del gato</h1>
+    <p id="turno">Jugador X</p>
+    <table border="1">
+        <tr>
+            <td id="celda1" onclick="gato(0);">
+                <img id="img0" src="https://www.publicdomainpictures.net/pictures/120000/nahled/white-texture-background.jpg" alt="0,0" width="100" height="100" />
+            </td>
+            <td id="celda2" onclick="gato(1);">
+                <img id="img1" src="https://www.publicdomainpictures.net/pictures/120000/nahled/white-texture-background.jpg" alt="0,1" width="100" height="100" />
+            </td>
+            <td id="celda3" onclick="gato(2);">
+                <img id="img2" src="https://www.publicdomainpictures.net/pictures/120000/nahled/white-texture-background.jpg" alt="0,2" width="100" height="100" />
+            </td>
+        </tr>
+        <tr>
+            <td id="celda4" onclick="gato(3);">
+                <img id="img3" src="https://www.publicdomainpictures.net/pictures/120000/nahled/white-texture-background.jpg" alt="1,0" width="100" height="100" />
+            </td>
+            <td id="celda5" onclick="gato(4);">
+                <img id="img4" src="https://www.publicdomainpictures.net/pictures/120000/nahled/white-texture-background.jpg" alt="1,1" width="100" height="100" />
+            </td>
+            <td id="celda6" onclick="gato(5);">
+                <img id="img5" src="https://www.publicdomainpictures.net/pictures/120000/nahled/white-texture-background.jpg" alt="1,2" width="100" height="100" />
+            </td>
+        </tr>
+        <tr>
+            <td id="celda7" onclick="gato(6);">
+                <img id="img6" src="https://www.publicdomainpictures.net/pictures/120000/nahled/white-texture-background.jpg" alt="2,0" width="100" height="100" />
+            </td>
+            <td id="celda8" onclick="gato(7);">
+                <img id="img7" src="https://www.publicdomainpictures.net/pictures/120000/nahled/white-texture-background.jpg" alt="2,1" width="100" height="100" />
+            </td>
+            <td id="celda9" onclick="gato(8);">
+                <img id="img8" src="https://www.publicdomainpictures.net/pictures/120000/nahled/white-texture-background.jpg" alt="2,2" width="100" height="100" />
+            </td>
+        </tr>
+    </table>
+    <p id="ganador">Sin ganador</p>
+    <input type="button" value="Reiniciar" onclick="reiniciar();" />
+</body>
+</html>
